@@ -2,13 +2,56 @@
   {
     "title": "Constitución de la República",
     "keywords": "derechos garantías constitucionales libertad defensa igualdad debido proceso",
-    "status": "pendiente de incorporar texto oficial",
-    "articles": []
+    "status": "Extractos del PDF aportado, edición identificada como 2014; vigencia actual no verificada.",
+    "articles": [
+      {
+        "number": 1,
+        "text": "Honduras es un Estado de Derecho, soberano, constituido como República libre, democrática e independiente para asegurar a sus habitantes el goce de la justicia, la libertad, la cultura y el bienestar económico y social.",
+        "source": "PDF aportado: CONSTITUCION DE LA REPUBLICA DE HONDURAS ACTUALIZADA 2014.pdf, página 1",
+        "version": "Decreto 131, edición identificada como 2014; extracto documental, vigencia no comprobada",
+        "verified": true
+      },
+      {
+        "number": 2,
+        "text": "La soberanía corresponde al pueblo del cual emanan todos los poderes del Estado que se ejercen por representación.",
+        "source": "PDF aportado: CONSTITUCION DE LA REPUBLICA DE HONDURAS ACTUALIZADA 2014.pdf, página 1",
+        "version": "Decreto 131, edición identificada como 2014; extracto documental, vigencia no comprobada",
+        "verified": true
+      },
+      {
+        "number": 4,
+        "text": "La forma de gobierno es republicana, democrática y representativa. Se ejerce por tres poderes; Legislativo, Ejecutivo y Judicial, complementarios e independientes y sin relaciones de subordinación.",
+        "source": "PDF aportado: CONSTITUCION DE LA REPUBLICA DE HONDURAS ACTUALIZADA 2014.pdf, página 2",
+        "version": "Decreto 131, edición identificada como 2014; extracto documental, vigencia no comprobada",
+        "verified": true
+      },
+      {
+        "number": 16,
+        "text": "Todos los tratados internacionales deben ser aprobados por el Congreso Nacional antes de su ratificación por el Poder Ejecutivo. Los tratados internacionales celebrados por Honduras con otros Estados, una vez que entran en vigor, forman parte del derecho interno.",
+        "source": "PDF aportado: CONSTITUCION DE LA REPUBLICA DE HONDURAS ACTUALIZADA 2014.pdf, página 6",
+        "version": "Decreto 131, edición identificada como 2014; extracto documental, vigencia no comprobada",
+        "verified": true
+      },
+      {
+        "number": 18,
+        "text": "En caso de conflicto entre el tratado o convención y la ley, prevalecerá el primero.",
+        "source": "PDF aportado: CONSTITUCION DE LA REPUBLICA DE HONDURAS ACTUALIZADA 2014.pdf, página 6",
+        "version": "Decreto 131, edición identificada como 2014; extracto documental, vigencia no comprobada",
+        "verified": true
+      },
+      {
+        "number": 36,
+        "text": "Son ciudadanos todos los hondureños mayores de (18) dieciocho años.",
+        "source": "PDF aportado: CONSTITUCION DE LA REPUBLICA DE HONDURAS ACTUALIZADA 2014.pdf, página 10",
+        "version": "Decreto 131, edición identificada como 2014; extracto documental, vigencia no comprobada",
+        "verified": true
+      }
+    ]
   },
   {
     "title": "Código Penal",
     "keywords": "delitos penas parricidio femicidio homicidio agravantes atenuantes autoría",
-    "status": "pendiente de incorporar texto oficial",
+    "status": "PDF aportado Decreto 144-83, histórico y sustituido; excluido de recuperación para derecho vigente. Pendiente Decreto 130-2017 y reformas.",
     "articles": []
   },
   {
