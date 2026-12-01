@@ -2,6 +2,89 @@
   {
     "title": "Constitución de la República",
     "keywords": "derechos garantías constitucionales libertad defensa igualdad debido proceso",
+    "status": "Decreto 131; edición identificada como 2025; vigencia y reformas posteriores no verificadas; PDF pendiente de carga en GitHub.",
+    "articles": [],
+    "pdf": "/documentos/CONSTITUCIONDELAREPUBLICADEHONDURAS(actualizada2025).pdf",
+    "historical": false
+  },
+  {
+    "title": "Código Penal",
+    "keywords": "delitos penas parricidio femicidio homicidio agravantes atenuantes autoría",
+    "status": "Decreto 130-2017; publicación original La Gaceta 34,940 del 10 de mayo de 2019; vigencia y reformas posteriores no verificadas; PDF pendiente de carga en GitHub.",
+    "articles": [],
+    "pdf": "/documentos/Codigo-Penal-Decreto_130-2017.pdf",
+    "historical": false
+  },
+  {
+    "title": "Código Procesal Penal",
+    "keywords": "audiencias medidas cautelares firma semanal prisión preventiva juicio pruebas",
+    "status": "Decreto 9-99-E; edición identificada como 2024; vigencia y reformas posteriores no verificadas; PDF pendiente de carga en GitHub.",
+    "articles": [],
+    "pdf": "/documentos/Codigo%20Procesal%20Penal%20(2024).pdf",
+    "historical": false
+  },
+  {
+    "title": "Código de la Niñez y la Adolescencia",
+    "keywords": "menores adolescentes justicia juvenil",
+    "status": "Decreto 73-96; compilación aportada; vigencia y reformas posteriores no verificadas; PDF pendiente de carga en GitHub.",
+    "articles": [],
+    "pdf": "/documentos/113_CodigodelaNinezylaAdolescenciaActualizadoalNuevoCodigoPenal.pdf",
+    "historical": false
+  },
+  {
+    "title": "Ley Especial contra el Lavado de Activos",
+    "keywords": "lavado activos dinero decomiso",
+    "status": "pendiente de incorporar texto oficial",
+    "articles": []
+  },
+  {
+    "title": "Legislación sobre tráfico ilícito de drogas",
+    "keywords": "drogas narcotráfico posesión sustancias",
+    "status": "pendiente de incorporar texto oficial",
+    "articles": []
+  },
+  {
+    "title": "Ley contra la Violencia Doméstica",
+    "keywords": "violencia doméstica protección familia",
+    "status": "Decreto 132-97; incluye texto original, reformas y texto reformado; vigencia y reformas posteriores no verificadas; PDF pendiente de carga en GitHub.",
+    "articles": [],
+    "pdf": "/documentos/LEY%20CONTRA%20LA%20VIOLENCIA%20DOMESTICA%20Y%20SUS%20REFORMAS.pdf",
+    "historical": false
+  },
+  {
+    "title": "Código Civil",
+    "keywords": "contratos bienes obligaciones herencia",
+    "status": "Decreto 76-1906; vigencia y reformas posteriores no verificadas; PDF pendiente de carga en GitHub.",
+    "articles": [],
+    "pdf": "/documentos/Codigo-Civil.pdf",
+    "historical": false
+  },
+  {
+    "title": "Código del Trabajo",
+    "keywords": "trabajo despido prestaciones salario",
+    "status": "Decreto 189-59; edición identificada como mayo 2018; vigencia y reformas posteriores no verificadas; PDF pendiente de carga en GitHub.",
+    "articles": [],
+    "pdf": "/documentos/Codigo%20del%20Trabajo%20(mayo%202018).pdf",
+    "historical": false
+  },
+  {
+    "title": "La Gaceta n.º 37,125 — 24 de abril de 2026",
+    "keywords": "constitución reforma congreso poder legislativo decreto 53-2026 61-2026",
+    "status": "Publicación aportada. Decreto 53-2026: reforma constitucional; ratificación y vigencia pendientes de verificar.",
+    "articles": [
+      {
+        "number": "Decreto 53-2026, artículo 1 (extracto)",
+        "text": "Reformar los artículos 189, 190, 194, 195, 201, 207, 208, 218, 241, 245 numeral 6) y 312 de la CONSTITUCIÓN DE LA REPÚBLICA, contenida en el Decreto No.131, de fecha 11 de Enero de 1982",
+        "source": "La Gaceta n.º 37,125, 24 de abril de 2026, página A.4",
+        "version": "Publicación de reforma; ratificación y vigencia no verificadas",
+        "verified": true
+      }
+    ],
+    "pdf": "/documentos/12120-20260424-37125.pdf"
+  },
+  {
+    "title": "Constitución de la República — histórico",
+    "keywords": "derechos garantías constitucionales libertad defensa igualdad debido proceso",
     "status": "Extractos del PDF aportado, edición identificada como 2014; vigencia actual no verificada.",
     "articles": [
       {
@@ -47,70 +130,15 @@
         "verified": true
       }
     ],
-    "pdf": "/documentos/CONSTITUCION%20DE%20LA%20REPUBLICA%20DE%20HONDURAS%20ACTUALIZADA%202014.pdf"
+    "pdf": "/documentos/CONSTITUCION%20DE%20LA%20REPUBLICA%20DE%20HONDURAS%20ACTUALIZADA%202014.pdf",
+    "historical": true
   },
   {
-    "title": "Código Penal",
+    "title": "Código Penal — histórico",
     "keywords": "delitos penas parricidio femicidio homicidio agravantes atenuantes autoría",
     "status": "PDF aportado Decreto 144-83, histórico y sustituido; excluido de recuperación para derecho vigente. Pendiente Decreto 130-2017 y reformas.",
     "articles": [],
-    "pdf": "/documentos/C%C3%B3digo_Penal.pdf"
-  },
-  {
-    "title": "Código Procesal Penal",
-    "keywords": "audiencias medidas cautelares firma semanal prisión preventiva juicio pruebas",
-    "status": "pendiente de incorporar texto oficial",
-    "articles": []
-  },
-  {
-    "title": "Código de la Niñez y la Adolescencia",
-    "keywords": "menores adolescentes justicia juvenil",
-    "status": "pendiente de incorporar texto oficial",
-    "articles": []
-  },
-  {
-    "title": "Ley Especial contra el Lavado de Activos",
-    "keywords": "lavado activos dinero decomiso",
-    "status": "pendiente de incorporar texto oficial",
-    "articles": []
-  },
-  {
-    "title": "Legislación sobre tráfico ilícito de drogas",
-    "keywords": "drogas narcotráfico posesión sustancias",
-    "status": "pendiente de incorporar texto oficial",
-    "articles": []
-  },
-  {
-    "title": "Ley contra la Violencia Doméstica",
-    "keywords": "violencia doméstica protección familia",
-    "status": "pendiente de incorporar texto oficial",
-    "articles": []
-  },
-  {
-    "title": "Código Civil",
-    "keywords": "contratos bienes obligaciones herencia",
-    "status": "pendiente de incorporar texto oficial",
-    "articles": []
-  },
-  {
-    "title": "Código del Trabajo",
-    "keywords": "trabajo despido prestaciones salario",
-    "status": "pendiente de incorporar texto oficial",
-    "articles": []
-  },
-  {
-    "title": "La Gaceta n.º 37,125 — 24 de abril de 2026",
-    "keywords": "constitución reforma congreso poder legislativo decreto 53-2026 61-2026",
-    "status": "Publicación aportada. Decreto 53-2026: reforma constitucional; ratificación y vigencia pendientes de verificar.",
-    "articles": [
-      {
-        "number": "Decreto 53-2026, artículo 1 (extracto)",
-        "text": "Reformar los artículos 189, 190, 194, 195, 201, 207, 208, 218, 241, 245 numeral 6) y 312 de la CONSTITUCIÓN DE LA REPÚBLICA, contenida en el Decreto No.131, de fecha 11 de Enero de 1982",
-        "source": "La Gaceta n.º 37,125, 24 de abril de 2026, página A.4",
-        "version": "Publicación de reforma; ratificación y vigencia no verificadas",
-        "verified": true
-      }
-    ],
-    "pdf": "/documentos/12120-20260424-37125.pdf"
+    "pdf": "/documentos/C%C3%B3digo_Penal.pdf",
+    "historical": true
   }
 ]
