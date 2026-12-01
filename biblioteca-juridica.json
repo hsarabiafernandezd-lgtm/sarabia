@@ -46,13 +46,15 @@
         "version": "Decreto 131, edición identificada como 2014; extracto documental, vigencia no comprobada",
         "verified": true
       }
-    ]
+    ],
+    "pdf": "/documentos/CONSTITUCION%20DE%20LA%20REPUBLICA%20DE%20HONDURAS%20ACTUALIZADA%202014.pdf"
   },
   {
     "title": "Código Penal",
     "keywords": "delitos penas parricidio femicidio homicidio agravantes atenuantes autoría",
     "status": "PDF aportado Decreto 144-83, histórico y sustituido; excluido de recuperación para derecho vigente. Pendiente Decreto 130-2017 y reformas.",
-    "articles": []
+    "articles": [],
+    "pdf": "/documentos/C%C3%B3digo_Penal.pdf"
   },
   {
     "title": "Código Procesal Penal",
@@ -108,6 +110,7 @@
         "version": "Publicación de reforma; ratificación y vigencia no verificadas",
         "verified": true
       }
-    ]
+    ],
+    "pdf": "/documentos/12120-20260424-37125.pdf"
   }
 ]
