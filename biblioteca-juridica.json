@@ -95,5 +95,19 @@
     "keywords": "trabajo despido prestaciones salario",
     "status": "pendiente de incorporar texto oficial",
     "articles": []
+  },
+  {
+    "title": "La Gaceta n.º 37,125 — 24 de abril de 2026",
+    "keywords": "constitución reforma congreso poder legislativo decreto 53-2026 61-2026",
+    "status": "Publicación aportada. Decreto 53-2026: reforma constitucional; ratificación y vigencia pendientes de verificar.",
+    "articles": [
+      {
+        "number": "Decreto 53-2026, artículo 1 (extracto)",
+        "text": "Reformar los artículos 189, 190, 194, 195, 201, 207, 208, 218, 241, 245 numeral 6) y 312 de la CONSTITUCIÓN DE LA REPÚBLICA, contenida en el Decreto No.131, de fecha 11 de Enero de 1982",
+        "source": "La Gaceta n.º 37,125, 24 de abril de 2026, página A.4",
+        "version": "Publicación de reforma; ratificación y vigencia no verificadas",
+        "verified": true
+      }
+    ]
   }
 ]
