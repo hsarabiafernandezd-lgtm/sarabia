@@ -2,7 +2,7 @@
   {
     "title": "Constitución de la República",
     "keywords": "derechos garantías constitucionales libertad defensa igualdad debido proceso",
-    "status": "Decreto 131; edición identificada como 2025; vigencia y reformas posteriores no verificadas; PDF pendiente de carga en GitHub.",
+    "status": "Decreto 131; edición identificada como 2025; vigencia y reformas posteriores no verificadas; PDF incorporado al repositorio; edición documental, vigencia no certificada.",
     "articles": [],
     "pdf": "/documentos/CONSTITUCIONDELAREPUBLICADEHONDURAS(actualizada2025).pdf",
     "historical": false
@@ -10,7 +10,7 @@
   {
     "title": "Código Penal",
     "keywords": "delitos penas parricidio femicidio homicidio agravantes atenuantes autoría",
-    "status": "Decreto 130-2017; publicación original La Gaceta 34,940 del 10 de mayo de 2019; vigencia y reformas posteriores no verificadas; PDF pendiente de carga en GitHub.",
+    "status": "Decreto 130-2017; publicación original La Gaceta 34,940 del 10 de mayo de 2019; vigencia y reformas posteriores no verificadas; PDF incorporado al repositorio; edición documental, vigencia no certificada.",
     "articles": [],
     "pdf": "/documentos/Codigo-Penal-Decreto_130-2017.pdf",
     "historical": false
@@ -18,7 +18,7 @@
   {
     "title": "Código Procesal Penal",
     "keywords": "audiencias medidas cautelares firma semanal prisión preventiva juicio pruebas",
-    "status": "Decreto 9-99-E; edición identificada como 2024; vigencia y reformas posteriores no verificadas; PDF pendiente de carga en GitHub.",
+    "status": "Decreto 9-99-E; edición identificada como 2024; vigencia y reformas posteriores no verificadas; PDF incorporado al repositorio; edición documental, vigencia no certificada.",
     "articles": [],
     "pdf": "/documentos/Codigo%20Procesal%20Penal%20(2024).pdf",
     "historical": false
@@ -26,7 +26,7 @@
   {
     "title": "Código de la Niñez y la Adolescencia",
     "keywords": "menores adolescentes justicia juvenil",
-    "status": "Decreto 73-96; compilación aportada; vigencia y reformas posteriores no verificadas; PDF pendiente de carga en GitHub.",
+    "status": "Decreto 73-96; compilación aportada; vigencia y reformas posteriores no verificadas; PDF incorporado al repositorio; edición documental, vigencia no certificada.",
     "articles": [],
     "pdf": "/documentos/113_CodigodelaNinezylaAdolescenciaActualizadoalNuevoCodigoPenal.pdf",
     "historical": false
@@ -46,7 +46,7 @@
   {
     "title": "Ley contra la Violencia Doméstica",
     "keywords": "violencia doméstica protección familia",
-    "status": "Decreto 132-97; incluye texto original, reformas y texto reformado; vigencia y reformas posteriores no verificadas; PDF pendiente de carga en GitHub.",
+    "status": "Decreto 132-97; incluye texto original, reformas y texto reformado; vigencia y reformas posteriores no verificadas; PDF incorporado al repositorio; edición documental, vigencia no certificada.",
     "articles": [],
     "pdf": "/documentos/LEY%20CONTRA%20LA%20VIOLENCIA%20DOMESTICA%20Y%20SUS%20REFORMAS.pdf",
     "historical": false
@@ -54,7 +54,7 @@
   {
     "title": "Código Civil",
     "keywords": "contratos bienes obligaciones herencia",
-    "status": "Decreto 76-1906; vigencia y reformas posteriores no verificadas; PDF pendiente de carga en GitHub.",
+    "status": "Decreto 76-1906; vigencia y reformas posteriores no verificadas; PDF incorporado al repositorio; edición documental, vigencia no certificada.",
     "articles": [],
     "pdf": "/documentos/Codigo-Civil.pdf",
     "historical": false
@@ -62,7 +62,7 @@
   {
     "title": "Código del Trabajo",
     "keywords": "trabajo despido prestaciones salario",
-    "status": "Decreto 189-59; edición identificada como mayo 2018; vigencia y reformas posteriores no verificadas; PDF pendiente de carga en GitHub.",
+    "status": "Decreto 189-59; edición identificada como mayo 2018; vigencia y reformas posteriores no verificadas; PDF incorporado al repositorio; edición documental, vigencia no certificada.",
     "articles": [],
     "pdf": "/documentos/Codigo%20del%20Trabajo%20(mayo%202018).pdf",
     "historical": false
@@ -136,7 +136,7 @@
   {
     "title": "Código Penal — histórico",
     "keywords": "delitos penas parricidio femicidio homicidio agravantes atenuantes autoría",
-    "status": "PDF aportado Decreto 144-83, histórico y sustituido; excluido de recuperación para derecho vigente. Pendiente Decreto 130-2017 y reformas.",
+    "status": "Decreto 144-83, versión histórica, sustituida por el Decreto 130-2017; conservar solo para referencias históricas.",
     "articles": [],
     "pdf": "/documentos/C%C3%B3digo_Penal.pdf",
     "historical": true
