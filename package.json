@@ -9,6 +9,7 @@
     "node": ">=22"
   },
   "dependencies": {
-    "pdf-parse": "2.4.5"
+    "pdf-parse": "2.4.5",
+    "jpeg-js": "0.4.4"
   }
 }
